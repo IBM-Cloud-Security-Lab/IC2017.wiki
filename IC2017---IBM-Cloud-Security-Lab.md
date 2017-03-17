@@ -1,4 +1,57 @@
 
-# Heading1
+# Hands-on Lab Session Number: 3024
 
-## Heading 2
+***
+
+## Lab Owners
+
+### Sreekanth (Sreek) Iyer
+Cloud Security Architect - IBM Watson & Cloud Platform - Security Developer Services
+
+### Karna Bojjireddy (Karna)
+Program Director, Offering Management and Strategy - IBM Watson & Cloud Platform - Security Developer Services
+
+### Jeffrey Kwong
+Software Engineer - Cloud Architecture & Solution Engineering
+
+
+***
+# Pre-requisites
+
+* You should have an IBM ID and registered for using IBM Bluemix https://console.ng.bluemix.net 
+* You should have a github account and access to https://github.com/ibm-cloud-architecture/refarch-cloudnative 
+
+
+# Software Installation
+
+* This lab uses an Ubuntu 14_04 image with some additional softwares installed. If you don't have that image, please follow the per-requisite software installation steps.
+
+* Open a terminal window and create a IC2017 directory in your home directory and ensure the git clone commands are done inside this directory for easy of use. 
+
+    //change to the home directory
+    cd 
+
+    //Remove the directory if there’s already one existing to pull down the latest code
+    rm –rf IC2017
+    mkdir IC2017 
+
+•	If you get permission errors with any of the install or run commands in this lab exercise, please prefix sudo to the # command.
+
+# Create security services & database instances
+
+* Create an instance of AppID Service
+  * https://console.ng.bluemix.net/catalog/services/app-id
+
+* Create an instance of Application Security on Cloud
+  * https://console.ng.bluemix.net/catalog/services/application-security-on-cloud/  
+
+* Create an instance of a IBM Key Protect service
+  * https://console.ng.bluemix.net/catalog/services/key-protect/ 
+
+* Create an instance of a Access Trail service
+  * https://console.ng.bluemix.net/catalog/services/access-trail/ 
+
+* Create the Database service instance (Cloudant NoSQL DB)
+  * https://console.ng.bluemix.net/catalog/services/cloudant-nosql-db
+  * Name your Cloudant service name like refarch-cloudantdb
+
