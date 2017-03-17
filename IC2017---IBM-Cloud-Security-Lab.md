@@ -35,7 +35,7 @@ Software Engineer - Cloud Architecture & Solution Engineering
         rm –rf IC2017
         mkdir IC2017 
 
-•	If you get permission errors with any of the install or run commands in this lab exercise, please prefix sudo to the # command.
+If you get permission errors with any of the install or run commands in this lab exercise, please prefix sudo to the # command.
 
 # Create security services & database instances
 
@@ -59,13 +59,20 @@ Software Engineer - Cloud Architecture & Solution Engineering
 
 * Create the Customer Microservice
   * Follow the instructions here –  https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-micro-customer
-  * Do a single deploy using the create toolchain button.
+  * Do a single click deploy using the create toolchain button.
 
 
 * Create the web-UI microservice
   * Follow the instructions in this link - https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web
 
-          cf push -n bluecompute-web-yourname -d mybluemix.net 
+      
+           cd ~/IC2017
+           git clone https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web.git
+           cd refarch-cloudnative-bluecompute-web/StoreWebApp/
+           cf login
+           cf push -n {your_app_host_name} -d {your_domain_name}
+
+           // For example - cf push -n bluecompute-web-yourname -d mybluemix.net 
         
 
 
