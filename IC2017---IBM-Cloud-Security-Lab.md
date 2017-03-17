@@ -128,11 +128,11 @@ module.exports = {
 
 // Configure passportjs to use WebAppStrategy
 passport.use(new WebAppStrategy({
-	tenantId: "c731cd53-f234-4b45-82fd-f1260f91d4f9",
-	clientId: "4348b060-9894-4aa9-b522-e415c79ff3a2",
-	secret: "Nzc4MDUzOTktYzllZC00MmYzLWFkMDAtYjY0ODVlNzhkNmY3",
-	oauthServerUrl: "https://appid-oauth.stage1.ng.bluemix.net/oauth/v3/c731cd53-f234-4b45-82fd-f1260f91d4f9",
-	redirectUri: "https://bluecompute-web-app-ic2017.stage1.mybluemix.net"+ CALLBACK_URL
+	tenantId: "XXXXXXX",
+	clientId: "XXXXXXXX",
+	secret: "XXXXXX",
+	oauthServerUrl: "https://URL",
+	redirectUri: "https://APP URL"+ CALLBACK_URL
   }));
 
 
