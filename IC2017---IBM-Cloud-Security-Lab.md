@@ -64,6 +64,8 @@ Software Engineer - Cloud Architecture & Solution Engineering
 
 * Create the web-UI microservice
   * Follow the instructions in this link - https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web
-        cf push -n bluecompute-web-yourname -d mybluemix.net 
+
+          cf push -n bluecompute-web-yourname -d mybluemix.net 
+        
 
 
