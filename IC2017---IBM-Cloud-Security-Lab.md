@@ -5,13 +5,13 @@
 
 ## Lab Owners
 
-### Sreekanth (Sreek) Iyer
+#### Sreekanth (Sreek) Iyer
 Cloud Security Architect - IBM Watson & Cloud Platform - Security Developer Services
 
-### Karna Bojjireddy (Karna)
+#### Karna Bojjireddy (Karna)
 Program Director, Offering Management and Strategy - IBM Watson & Cloud Platform - Security Developer Services
 
-### Jeffrey Kwong
+#### Jeffrey Kwong
 Software Engineer - Cloud Architecture & Solution Engineering
 
 
@@ -28,12 +28,12 @@ Software Engineer - Cloud Architecture & Solution Engineering
 
 * Open a terminal window and create a IC2017 directory in your home directory and ensure the git clone commands are done inside this directory for easy of use. 
 
-    //change to the home directory
-    cd 
+        //change to the home directory
+        cd 
 
-    //Remove the directory if there’s already one existing to pull down the latest code
-    rm –rf IC2017
-    mkdir IC2017 
+        //Remove the directory if there’s already one existing to pull down the latest code
+        rm –rf IC2017
+        mkdir IC2017 
 
 •	If you get permission errors with any of the install or run commands in this lab exercise, please prefix sudo to the # command.
 
@@ -54,4 +54,16 @@ Software Engineer - Cloud Architecture & Solution Engineering
 * Create the Database service instance (Cloudant NoSQL DB)
   * https://console.ng.bluemix.net/catalog/services/cloudant-nosql-db
   * Name your Cloudant service name like refarch-cloudantdb
+
+# Create and deploy the microservices
+
+* Create the Customer Microservice
+  * Follow the instructions here –  https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-micro-customer
+  * Do a single deploy using the create toolchain button.
+
+
+* Create the web-UI microservice
+  * Follow the instructions in this link - https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web
+        cf push -n bluecompute-web-yourname -d mybluemix.net 
+
 
