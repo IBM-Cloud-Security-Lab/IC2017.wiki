@@ -12,6 +12,8 @@ Key Areas Covered
 
 
 
+# Hands-on Lab Session Number: 3024
+
 
 
 
@@ -210,8 +212,6 @@ or functionality described for our products remains at our sole discretion.
 Performance is based on measurements and projections 
 using standard IBM benchmarks in a controlled environment. The actual throughput or performance that any user will experience will vary depending upon many factors, including considerations such as the amount of multiprogramming in
 the user’s job stream, the I/O configuration, the storage configuration, and the workload processed. Therefore, no assurance can be given that an individual user will achieve results similar to those stated here.**
-
-# Hands-on Lab Session Number: 3024
 
 ***
 
