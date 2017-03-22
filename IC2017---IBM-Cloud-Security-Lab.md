@@ -42,18 +42,23 @@ Software Engineer - Cloud Architecture & Solution Engineering
 
  # Software Installation
 
- * This lab uses an Ubuntu 14_04 image with some additional softwares installed. If you don't have that image, please follow the per-requisite software installation steps.
+ * This lab uses an Ubuntu 14_04 image with some additional softwares installed. If you don't have that image, please follow the pre-requisite software installation steps.
 
  * Open a terminal window and create a IC2017 directory in your home directory and ensure the git clone commands are done inside this directory for easy of use. 
 
-      //change to the home directory
-       cd 
+   change to the home directory
+   
+   ```
+   # cd
+   ```
 
-        //Remove the directory if there’s already one existing to pull down the latest code
-         rm –rf IC2017
-         mkdir IC2017 
+   Remove the directory if there’s already one existing to pull down the latest code
+   ```
+   # rm –rf IC2017
+   # mkdir IC2017 
+   ```
 
- If you get permission errors with any of the install or run commands in this lab exercise, please prefix sudo to the # command.
+   If you get permission errors with any of the install or run commands in this lab exercise, please prefix sudo to the # command.
 
 # Create security services & database instances
 
@@ -63,7 +68,7 @@ Software Engineer - Cloud Architecture & Solution Engineering
  * Create an instance of Application Security on Cloud
    * https://console.ng.bluemix.net/catalog/services/application-security-on-cloud/  
 
-  * Create an instance of a IBM Key Protect service
+ * Create an instance of a IBM Key Protect service
    * https://console.ng.bluemix.net/catalog/services/key-protect/ 
 
  * Create an instance of a Access Trail service
@@ -76,7 +81,7 @@ Software Engineer - Cloud Architecture & Solution Engineering
 # Create and deploy the microservices
 
 * Create the Customer Microservice
-   * Follow the instructions here –  https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-micro-customer
+  * Follow the instructions here –  https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-micro-customer
   * Do a single click deploy using the create toolchain button.
 
 
@@ -86,11 +91,11 @@ Software Engineer - Cloud Architecture & Solution Engineering
 # Identity & Access  (AppID)
 
   Edit the package.json file to include the following packages
-
+  ```
                "bluemix-appid": "1.0.0",
                "log4js": "^1.1.0",
                "passport": "^0.3.2"
-
+  ```
 
   Edit the app.js file to include the following
 
@@ -100,7 +105,9 @@ Software Engineer - Cloud Architecture & Solution Engineering
 
 ### Create a new customer record
 
-       curl -X POST -H "Content-Type: application/json" -d '{"username": "foo1", "firstName": "foo", "lastName": "bar","imageUrl":"img", "email": "foo@bar.com"}' -i https://<your-app-route-name>/micro/customer  
+```
+# curl -X POST -H "Content-Type: application/json" -d '{"username": "foo1", "firstName": "foo", "lastName": "bar","imageUrl":"img", "email": "foo@bar.com"}' -i https://<your-app-route-name>/micro/customer  
+```
 
 Verify the customer record created
 
@@ -120,8 +127,9 @@ Launch the Cloudant database console and check out the new customer record creat
 * Save
 
 Create a new customer record
-        curl -X POST -H "Content-Type: application/json" -d '{"username": "foo2", "firstName": "foo", "lastName": "bar","imageUrl":"img", "email": "foo@bar.com"}' -i https://<your-app-route-name>/micro/customer 
- 
+```
+# curl -X POST -H "Content-Type: application/json" -d '{"username": "foo2", "firstName": "foo", "lastName": "bar","imageUrl":"img", "email": "foo@bar.com"}' -i https://<your-app-route-name>/micro/customer 
+```
 
 Launch the Cloudant database console and check out the new customer record created.
 * You can observe that the customer data is encryptded 
@@ -145,32 +153,32 @@ Launch the Cloudant database console and check out the new customer record creat
 *   Fix the vulnerable packages in the container
 
  For details refer :
- https://console.ng.bluemix.net/docs/containers/va/va_index.html
+ [https://console.ng.bluemix.net/docs/containers/va/va_index.html](https://console.ng.bluemix.net/docs/containers/va/va_index.html)
 
 ## Application Security on Cloud
  ### Dynamic Scan
 
  * Create new Scan
-*  Select Web 
-*  Select Dynamic
-*  Select Public Network
-*  Input the URL for your application (check with the instructor)
-*  Select Staging site
-*  Does your app require users to login.? Yes/No
-*  Click Continue
-*  Select URL Verification
-*  Click download and get the verification file
-*  Copy or save the file into ~/IC2017/refarch-cloudnative-bluecompute-web/StoreWebApp/public directory
-*  cf push -n bluecompute-web-yourname -d mybluemix.net 
-*  Get back to the AppScan Service window
-*  Click Verify
-*  Start Scan
-*  On completion on the scan, you will receive an email on your mailbox.
-*  Download the scan report
-*  Discuss the scan report
+ *  Select Web 
+ *  Select Dynamic
+ *  Select Public Network
+ *  Input the URL for your application (check with the instructor)
+ *  Select Staging site
+ *  Does your app require users to login.? Yes/No
+ *  Click Continue
+ *  Select URL Verification
+ *  Click download and get the verification file
+ *  Copy or save the file into `~/IC2017/refarch-cloudnative-bluecompute-web/StoreWebApp/public` directory
+ *  `cf push -n bluecompute-web-yourname -d mybluemix.net`
+ *  Get back to the AppScan Service window
+ *  Click Verify
+ *  Start Scan
+ *  On completion on the scan, you will receive an email on your mailbox.
+ *  Download the scan report
+ *  Discuss the scan report
 
 For details on Mobile Analysis, Static Analysis, Dynamic Analysis refer : 
-https://console.ng.bluemix.net/docs/services/ApplicationSecurityonCloud/index.html 
+[https://console.ng.bluemix.net/docs/services/ApplicationSecurityonCloud/index.html](https://console.ng.bluemix.net/docs/services/ApplicationSecurityonCloud/index.html)
 
 # Security Monitoring and Intelligence (Access Trail)
 * Select the Access Trail
