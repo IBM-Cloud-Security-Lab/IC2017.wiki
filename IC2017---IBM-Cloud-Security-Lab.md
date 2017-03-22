@@ -4,16 +4,19 @@ Welcome to the IC2017 wiki!
 
 Key Areas Covered
 
-## Identity & Access
-## Network Security
-## Data Protection
-## Secure Dev-Ops
-## Security Monitoring & Intelligence
-
-
+* Identity & Access
+   * App ID
+* Data Protection
+   * Key Protect
+* Secure Dev-Ops
+  * Vulnerability Advisors for Containers
+  * Application Security on Cloud  
+* Security Monitoring & Intelligence
+   * Access Trail
+* Network Security
+   * Concepts on network and application isolation 
 
 # Hands-on Lab Session Number: 3024
-
 
 
 
@@ -30,74 +33,87 @@ Program Director, Offering Management and Strategy - IBM Watson & Cloud Platform
 Software Engineer - Cloud Architecture & Solution Engineering
 
 
-***
-# Pre-requisites
+ ***
+ # Pre-requisites
 
-* You should have an IBM ID and registered for using IBM Bluemix https://console.ng.bluemix.net 
-* You should have a github account and access to https://github.com/ibm-cloud-architecture/refarch-cloudnative 
+ * You should have an IBM ID and registered for using IBM Bluemix https://console.ng.bluemix.net 
+ * You should have a github account and access to https://github.com/ibm-cloud-architecture/refarch-cloudnative 
 
 
-# Software Installation
+ # Software Installation
 
-* This lab uses an Ubuntu 14_04 image with some additional softwares installed. If you don't have that image, please follow the per-requisite software installation steps.
+ * This lab uses an Ubuntu 14_04 image with some additional softwares installed. If you don't have that image, please follow the per-requisite software installation steps.
 
-* Open a terminal window and create a IC2017 directory in your home directory and ensure the git clone commands are done inside this directory for easy of use. 
+ * Open a terminal window and create a IC2017 directory in your home directory and ensure the git clone commands are done inside this directory for easy of use. 
 
-        //change to the home directory
-        cd 
+      //change to the home directory
+       cd 
 
         //Remove the directory if there’s already one existing to pull down the latest code
-        rm –rf IC2017
-        mkdir IC2017 
+         rm –rf IC2017
+         mkdir IC2017 
 
-If you get permission errors with any of the install or run commands in this lab exercise, please prefix sudo to the # command.
+ If you get permission errors with any of the install or run commands in this lab exercise, please prefix sudo to the # command.
 
 # Create security services & database instances
 
-* Create an instance of AppID Service
-  * https://console.ng.bluemix.net/catalog/services/app-id
+ * Create an instance of AppID Service
+   * https://console.ng.bluemix.net/catalog/services/app-id
 
-* Create an instance of Application Security on Cloud
-  * https://console.ng.bluemix.net/catalog/services/application-security-on-cloud/  
+ * Create an instance of Application Security on Cloud
+   * https://console.ng.bluemix.net/catalog/services/application-security-on-cloud/  
 
-* Create an instance of a IBM Key Protect service
-  * https://console.ng.bluemix.net/catalog/services/key-protect/ 
+  * Create an instance of a IBM Key Protect service
+   * https://console.ng.bluemix.net/catalog/services/key-protect/ 
 
-* Create an instance of a Access Trail service
-  * https://console.ng.bluemix.net/catalog/services/access-trail/ 
+ * Create an instance of a Access Trail service
+   * https://console.ng.bluemix.net/catalog/services/access-trail/ 
 
-* Create the Database service instance (Cloudant NoSQL DB)
-  * https://console.ng.bluemix.net/catalog/services/cloudant-nosql-db
-  * Name your Cloudant service name like refarch-cloudantdb
+ * Create the Database service instance (Cloudant NoSQL DB)
+   * https://console.ng.bluemix.net/catalog/services/cloudant-nosql-db
+     * Name your Cloudant service name like refarch-cloudantdb
 
 # Create and deploy the microservices
 
 * Create the Customer Microservice
-  * Follow the instructions here –  https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-micro-customer
+   * Follow the instructions here –  https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-micro-customer
   * Do a single click deploy using the create toolchain button.
 
 
 * Create the web-UI microservice
-  * Follow the instructions in this link - https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web
+   * Follow the instructions in this link - https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web
 
-      
-           cd ~/IC2017
-           git clone https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web.git
-           cd refarch-cloudnative-bluecompute-web/StoreWebApp/
-           cf login
-           cf push -n {your_app_host_name} -d {your_domain_name}
+# Identity & Access  (AppID)
 
-           // For example - cf push -n bluecompute-web-yourname -d mybluemix.net 
-        
+  Edit the package.json file to include the following packages
+
+               "bluemix-appid": "1.0.0",
+               "log4js": "^1.1.0",
+               "passport": "^0.3.2"
 
 
-# Application Identity Integration  (AppID)
-
-* Edit the **package.json** file to include the following packages
-
-              "bluemix-appid": "1.0.0",
-              "log4js": "^1.1.0",
-              "passport": "^0.3.2"
+  Edit the app.js file to include the following
 
 
-*
+
+ # Data Protection
+   
+ # Secure Dev-Ops
+
+ ## Vulnerability Advisor for Containers
+
+*   Select the container row showing violation to see details of the container vulnerabilities
+*   View the overview page
+*   Click on the View Report
+*   Click on Risk Analysis
+*   Review the list of Vulnerable packages
+*   Review Container Settings
+*   Review Application Configurations
+*   Review Docker Image Source
+*   Review Manage Polices
+*   Try deploying a new instance of the image through the Dashboard The updated policy blocks the deployment.
+*   Fix the container settings related to password policies.
+*   Fix the vulnerable packages in the container
+
+ For details refer :
+ https://console.ng.bluemix.net/docs/containers/va/va_index.html
