@@ -98,6 +98,18 @@ Software Engineer - Cloud Architecture & Solution Engineering
 
  # Data Protection
 
+### Create a new customer record
+
+       curl -X POST -H "Content-Type: application/json" -d '{"username": "foo1", "firstName": "foo", "lastName": "bar","imageUrl":"img", "email": "foo@bar.com"}' -i https://<your-app-route-name>/micro/customer  
+
+Verify the customer record created
+
+Launch the Cloudant database console and check out the new customer record created.
+* You can observe that the data is available 
+
+
+### Re-deploy the customer microservice using the code from keyprotect branch
+
 * Go to https://console.ng.bluemix.net/devops/toolchains
 * Select the tool chain deployed for customer service
 * Select the delivery pipeline
@@ -107,8 +119,14 @@ Software Engineer - Cloud Architecture & Solution Engineering
 * Change the branch from master to keyprotect
 * Save
 
+Create a new customer record
+        curl -X POST -H "Content-Type: application/json" -d '{"username": "foo2", "firstName": "foo", "lastName": "bar","imageUrl":"img", "email": "foo@bar.com"}' -i https://<your-app-route-name>/micro/customer 
+ 
 
-   
+Launch the Cloudant database console and check out the new customer record created.
+* You can observe that the customer data is encryptded 
+
+
  # Secure Dev-Ops
 
  ## Vulnerability Advisor for Containers
