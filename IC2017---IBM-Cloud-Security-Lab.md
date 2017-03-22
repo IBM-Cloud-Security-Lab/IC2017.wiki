@@ -109,10 +109,10 @@ Software Engineer - Cloud Architecture & Solution Engineering
 # curl -X POST -H "Content-Type: application/json" -d '{"username": "foo1", "firstName": "foo", "lastName": "bar","imageUrl":"img", "email": "foo@bar.com"}' -i https://<your-app-route-name>/micro/customer  
 ```
 
-Verify the customer record created
+### Verify the customer record created
 
 Launch the Cloudant database console and check out the new customer record created.
-* You can observe that the data is available 
+* You can observe that the data is available unencrypted
 
 
 ### Re-deploy the customer microservice using the code from keyprotect branch
@@ -126,18 +126,18 @@ Launch the Cloudant database console and check out the new customer record creat
 * Change the branch from master to keyprotect
 * Save
 
-Create a new customer record
+### Create a new customer record
 ```
 # curl -X POST -H "Content-Type: application/json" -d '{"username": "foo2", "firstName": "foo", "lastName": "bar","imageUrl":"img", "email": "foo@bar.com"}' -i https://<your-app-route-name>/micro/customer 
 ```
 
-Launch the Cloudant database console and check out the new customer record created.
-* You can observe that the customer data is encryptded 
+### Launch the Cloudant database console and check out the new customer record created.
+* You can observe that the customer data is encrypted 
 
 
- # Secure Dev-Ops
+# Secure Dev-Ops
 
- ## Vulnerability Advisor for Containers
+## Vulnerability Advisor for Containers
 
 *   Select the container row showing violation to see details of the container vulnerabilities
 *   View the overview page
@@ -152,7 +152,7 @@ Launch the Cloudant database console and check out the new customer record creat
 *   Fix the container settings related to password policies.
 *   Fix the vulnerable packages in the container
 
- For details refer :
+For details refer :
  [https://console.ng.bluemix.net/docs/containers/va/va_index.html](https://console.ng.bluemix.net/docs/containers/va/va_index.html)
 
 ## Application Security on Cloud
