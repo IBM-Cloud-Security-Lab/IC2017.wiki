@@ -140,3 +140,10 @@ Software Engineer - Cloud Architecture & Solution Engineering
 *  Download the scan report
 *  Discuss the scan report
 
+For details on Mobile Analysis, Static Analysis, Dynamic Analysis refer : 
+https://console.ng.bluemix.net/docs/services/ApplicationSecurityonCloud/index.html 
+
+#Security Monitoring and Intelligence (Access Trail)
+* Select the Access Trail
+* View access trail for calls made to Key Protect APIs
+* Explore the Advanced View for Access Trail
