@@ -97,6 +97,17 @@ Software Engineer - Cloud Architecture & Solution Engineering
 
 
  # Data Protection
+
+* Go to https://console.ng.bluemix.net/devops/toolchains
+* Select the tool chain deployed for customer service
+* Select the delivery pipeline
+* Select the build card
+* Select configuration menu
+* Select the Input tab
+* Change the branch from master to keyprotect
+* Save
+
+
    
  # Secure Dev-Ops
 
@@ -118,8 +129,8 @@ Software Engineer - Cloud Architecture & Solution Engineering
  For details refer :
  https://console.ng.bluemix.net/docs/containers/va/va_index.html
 
-##Application Security on Cloud
- ###Dynamic Scan
+## Application Security on Cloud
+ ### Dynamic Scan
 
  * Create new Scan
 *  Select Web 
@@ -143,7 +154,7 @@ Software Engineer - Cloud Architecture & Solution Engineering
 For details on Mobile Analysis, Static Analysis, Dynamic Analysis refer : 
 https://console.ng.bluemix.net/docs/services/ApplicationSecurityonCloud/index.html 
 
-#Security Monitoring and Intelligence (Access Trail)
+# Security Monitoring and Intelligence (Access Trail)
 * Select the Access Trail
 * View access trail for calls made to Key Protect APIs
 * Explore the Advanced View for Access Trail
