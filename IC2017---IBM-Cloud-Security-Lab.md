@@ -117,3 +117,26 @@ Software Engineer - Cloud Architecture & Solution Engineering
 
  For details refer :
  https://console.ng.bluemix.net/docs/containers/va/va_index.html
+
+##Application Security on Cloud
+ ###Dynamic Scan
+
+ * Create new Scan
+*  Select Web 
+*  Select Dynamic
+*  Select Public Network
+*  Input the URL for your application (check with the instructor)
+*  Select Staging site
+*  Does your app require users to login.? Yes/No
+*  Click Continue
+*  Select URL Verification
+*  Click download and get the verification file
+*  Copy or save the file into ~/IC2017/refarch-cloudnative-bluecompute-web/StoreWebApp/public directory
+*  cf push -n bluecompute-web-yourname -d mybluemix.net 
+*  Get back to the AppScan Service window
+*  Click Verify
+*  Start Scan
+*  On completion on the scan, you will receive an email on your mailbox.
+*  Download the scan report
+*  Discuss the scan report
+
