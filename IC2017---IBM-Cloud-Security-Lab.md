@@ -88,19 +88,27 @@ Software Engineer - Cloud Architecture & Solution Engineering
 * Create the web-UI microservice
    * Follow the instructions in this link - https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web
 
+
+git clone https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web.git
+cd refarch-cloudnative-bluecompute-web/StoreWebApp/
+cf push -n <bluecompute-web-yourname> -d mybluemix.net
+
 # Identity & Access  (AppID)
 
+
+* Access your bluecompute web  application on Bluemix
+  for example http://bluecompute-web-yourname.mybluemix.net/
+
+* Observe that there is no authentication or user engagement enabled for this website. You also notice that you can access the Inventory page without being authenticated.
+
+* Go to the newly created App ID service
+* Select the **connections** tab
+* Click on **create new connection**
+* Select your bluecompute-web-app.
+* Select **cancel** for the question on whether you want to restage your application now. We will restage the app after the below code changes.
 * Check out the appid branch of the Web application 
-                     git clone  --branch appid https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web.git
 
-* Get the credentials for the AppID Service
-                     cf service-key "<service-name>" "<Credentials>"
-        
-* For example,
-        cf service-key "AppID-2017" "Credentials-1"
-
-* Update the config details in **app.js** with the above credentials details.
-* Also specify the redirect URI with the credentials
+git checkout appid
 
 * Try accessing http://bluecompute-web-yourapp/inventory
   * App ID will redirect you to the social login
