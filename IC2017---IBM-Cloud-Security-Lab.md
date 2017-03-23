@@ -90,15 +90,13 @@ Software Engineer - Cloud Architecture & Solution Engineering
 
 # Identity & Access  (AppID)
 
-  Edit the package.json file to include the following packages
-  ```
-               "bluemix-appid": "1.0.0",
-               "log4js": "^1.1.0",
-               "passport": "^0.3.2"
-  ```
+* Check out the appid branch of the Web application
+              git clone --branch appid https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web.git
 
-  Edit the app.js file to include the following
+* Get the credentials for the AppID Service
+                   cf service-key "App ID - IC2017" "Credentials-1"
 
+Update the config and the redirect URI with the credentials
 
 
  # Data Protection
