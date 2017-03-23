@@ -90,14 +90,26 @@ Software Engineer - Cloud Architecture & Solution Engineering
 
 # Identity & Access  (AppID)
 
-* Check out the appid branch of the Web application
-              git clone --branch appid https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web.git
+* Check out the appid branch of the Web application 
+                     git clone  --branch appid https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web.git
 
 * Get the credentials for the AppID Service
-                   cf service-key "App ID - IC2017" "Credentials-1"
+                     cf service-key "<service-name>" "<Credentials>"
+        
+* For example,
+        cf service-key "AppID-2017" "Credentials-1"
 
-Update the config and the redirect URI with the credentials
+* Update the config details in **app.js** with the above credentials details.
+* Also specify the redirect URI with the credentials
 
+* Try accessing http://bluecompute-web-yourapp/inventory
+  * App ID will redirect you to the social login
+  * Once authenticated, you should be able to access the inventory page and the details.
+
+* Try accessing http://bluecompute-web-yourapp/inventory
+  * App ID will redirect you to the social login page
+  * Once authenticated the user details are displayed in the JSON format.
+   
 
  # Data Protection
 
