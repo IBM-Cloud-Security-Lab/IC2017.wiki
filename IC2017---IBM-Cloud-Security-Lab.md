@@ -25,13 +25,15 @@ Key Areas Covered
 
 #### Sreekanth (Sreek) Iyer
 Cloud Security Architect - IBM Watson & Cloud Platform - Security Developer Services
+sreek.iyer@in.ibm.com
 
 #### Karna Bojjireddy (Karna)
 Program Director, Offering Management and Strategy - IBM Watson & Cloud Platform - Security Developer Services
+karub@us.ibm.com
 
 #### Jeffrey Kwong
 Software Engineer - Cloud Architecture & Solution Engineering
-
+jkwong@ca.ibm.com
 
  ***
  # Pre-requisites
@@ -84,8 +86,7 @@ If you get permission errors with any of the install or run commands in this lab
 # Create and deploy the microservices
 
 * Create the Customer Microservice
-  * Follow the instructions here –  https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-micro-customer
-  * Do a single click deploy using the create toolchain button.
+  * Do a single click deploy using the create toolchain button that you can find in this repository  –  https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-micro-customer
 
 
 * Create the web-UI microservice
@@ -93,6 +94,7 @@ If you get permission errors with any of the install or run commands in this lab
          git clone https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web.git
          cd refarch-cloudnative-bluecompute-web/StoreWebApp/
          cf push -n <bluecompute-web-yourname> -d mybluemix.net
+         // For example cf push bluecompute-web-myname -d mybluemix.net
 
   * For more details about the app refer to this link - https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web
   * Please note we are using the r2base and appid branches of this application for this Lab.
