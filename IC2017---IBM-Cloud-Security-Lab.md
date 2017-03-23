@@ -51,12 +51,9 @@ Software Engineer - Cloud Architecture & Solution Engineering
                   cd
                   rm -rf IC2017
                   mkdir IC2017
+                  cd IC2017
 
-
-   
-
-
-   If you get permission errors with any of the install or run commands in this lab exercise, please prefix sudo to the # command.
+If you get permission errors with any of the install or run commands in this lab exercise, please prefix sudo to the # command.
 
 # Create security services & database instances
 
@@ -109,9 +106,11 @@ Software Engineer - Cloud Architecture & Solution Engineering
 * Check out the appid branch of the Web application 
   ```
    git checkout appid
+   // push the changed code to Bluemix
+   cf push -n <bluecompute-web-yourname> -d mybluemix.net
    ```
 
-* Try accessing http://bluecompute-web-yourapp/inventory
+* Try accessing the same application http://bluecompute-web-yourapp/inventory
   * App ID will redirect you to the social login
   * Once authenticated, you should be able to access the inventory page and the details.
 
@@ -119,6 +118,9 @@ Software Engineer - Cloud Architecture & Solution Engineering
   * App ID will redirect you to the social login page
   * Once authenticated the user details are displayed in the JSON format.
    
+* Explore and understand the code changes made for AppID.
+
+### For more details refer - https://console.ng.bluemix.net/docs/#services/appid/index.html
 
  # Data Protection
 
@@ -153,6 +155,7 @@ Launch the Cloudant database console and check out the new customer record creat
 ### Launch the Cloudant database console and check out the new customer record created.
 * You can observe that the customer data is encrypted 
 
+### For more details refer - https://console.ng.bluemix.net/docs/services/keymgmt/index.html
 
 # Secure Dev-Ops
 
@@ -171,7 +174,7 @@ Launch the Cloudant database console and check out the new customer record creat
 *   Fix the container settings related to password policies.
 *   Fix the vulnerable packages in the container
 
-For details refer :
+### For details refer :
  [https://console.ng.bluemix.net/docs/containers/va/va_index.html](https://console.ng.bluemix.net/docs/containers/va/va_index.html)
 
 ## Application Security on Cloud
@@ -200,6 +203,7 @@ For details on Mobile Analysis, Static Analysis, Dynamic Analysis refer :
 [https://console.ng.bluemix.net/docs/services/ApplicationSecurityonCloud/index.html](https://console.ng.bluemix.net/docs/services/ApplicationSecurityonCloud/index.html)
 
 # Security Monitoring and Intelligence (Access Trail)
+
 * Select the Access Trail
 * View access trail for calls made to Key Protect APIs
 * Explore the Advanced View for Access Trail
