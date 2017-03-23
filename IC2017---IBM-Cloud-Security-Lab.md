@@ -100,7 +100,7 @@ If you get permission errors with any of the install or run commands in this lab
   * Please note we are using the r2base and appid branches of this application for this Lab.
 
 
-# Identity & Access  (AppID)
+# Identity & Access  (App ID)
 
 
 * Access your bluecompute web  application on Bluemix
