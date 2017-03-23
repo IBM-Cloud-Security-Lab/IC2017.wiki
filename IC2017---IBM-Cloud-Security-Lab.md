@@ -46,17 +46,15 @@ Software Engineer - Cloud Architecture & Solution Engineering
 
  * Open a terminal window and create a IC2017 directory in your home directory and ensure the git clone commands are done inside this directory for easy of use. 
 
-   change to the home directory
-   
-   ```
-   # cd
-   ```
+ * change to the home directory and recreate the IC2017 directory. This is required as the code in this directory of your VM may be outdated. So we will clear and do it fresh.
 
-   Remove the directory if there’s already one existing to pull down the latest code
-   ```
-   # rm –rf IC2017
-   # mkdir IC2017 
-   ```
+                  cd
+                  rm -rf IC2017
+                  mkdir IC2017
+
+
+   
+
 
    If you get permission errors with any of the install or run commands in this lab exercise, please prefix sudo to the # command.
 
@@ -92,7 +90,7 @@ Software Engineer - Cloud Architecture & Solution Engineering
          cf push -n <bluecompute-web-yourname> -d mybluemix.net
 
   * For more details about the app refer to this link - https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web
-* Please note we are using the r2base and appid branches of this application for this Lab.
+  * Please note we are using the r2base and appid branches of this application for this Lab.
 
 
 # Identity & Access  (AppID)
@@ -109,8 +107,9 @@ Software Engineer - Cloud Architecture & Solution Engineering
 * Select your bluecompute-web-app.
 * Select **cancel** for the question on whether you want to restage your application now. We will restage the app after the below code changes.
 * Check out the appid branch of the Web application 
-
-git checkout appid
+  ```
+   git checkout appid
+   ```
 
 * Try accessing http://bluecompute-web-yourapp/inventory
   * App ID will redirect you to the social login
