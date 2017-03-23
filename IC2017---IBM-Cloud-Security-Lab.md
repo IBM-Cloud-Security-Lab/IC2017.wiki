@@ -55,6 +55,14 @@ Software Engineer - Cloud Architecture & Solution Engineering
 
 If you get permission errors with any of the install or run commands in this lab exercise, please prefix sudo to the # command.
 
+# Create a New Space in Bluemix
+1.	Login to IBM Bluemix using your IBM ID - https://console.ng.bluemix.net/ 
+2.	Click on the Bluemix account in the top right corner of the web interface.
+3.	Click Create a new space.
+4.	Enter "cloudnative-dev" for the space name and complete the wizard.
+
+### For details refer: https://console.ng.bluemix.net/docs/admin/orgs_spaces.html 
+
 # Create security services & database instances
 
  * Create an instance of AppID Service
