@@ -86,12 +86,14 @@ Software Engineer - Cloud Architecture & Solution Engineering
 
 
 * Create the web-UI microservice
-   * Follow the instructions in this link - https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web
 
+         git clone https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web.git
+         cd refarch-cloudnative-bluecompute-web/StoreWebApp/
+         cf push -n <bluecompute-web-yourname> -d mybluemix.net
 
-git clone https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web.git
-cd refarch-cloudnative-bluecompute-web/StoreWebApp/
-cf push -n <bluecompute-web-yourname> -d mybluemix.net
+  * For more details about the app refer to this link - https://github.com/IBM-Cloud-Security-Lab/refarch-cloudnative-bluecompute-web
+* Please note we are using the r2base and appid branches of this application for this Lab.
+
 
 # Identity & Access  (AppID)
 
